@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="./Assets/starwarss.gif" alt="Qaevix" />
+  <img src="./Assets/anakinnn.gif" alt="Qaevix" />
 </p>
 
 <p align="center">
